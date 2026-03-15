@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khadyo - Shopping Cart</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="shopping.css">
+</head>
+<body>
+    <div id="main">
+        
+        <header>
+            <div class="logo">
+                <a href="/index.html"><img src="/images/logo.png" alt="Khadyo"></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="/index.html">HOME</a></li>
+                    <li><a href="/AboutUS.html">ABOUT US</a></li>
+                    <li><a href="/Menu.html">MENU</a></li>
+                    <li><a href="/Blog.html">BLOG</a></li>
+                    <li><a href="/pages.html">PAGES</a></li>
+                    <li><a href="/ContactUS.html">CONTACT US</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <a href="/wishlistpage.html"><button><i class="fas fa-heart"></i></button></a>
+                <a href="/profile.html"><button><i class="fas fa-user"></i></button></a>
+                <a href="/shopping.html"><button class="active"><i class="fas fa-shopping-basket"></i></button></a>
+                <button class="login-btn">Login</button>
+            </div>
+        </header>
+
+        
+        <section class="cart-hero">
+            <div class="hero-bg-pattern"></div>
+            <div class="hero-decor-left">
+                <img src="/images/cornerleft.png" alt="">
+                <img src="/images/cornertop.png" alt="" class="cornertop">
+            </div>
+            <div class="hero-decor-right">
+                <img src="/images/section7image5.png" alt="" class="section1image5">
+                <img src="/images/cornertop.png" alt="" class="cornertop1">
+                <img src="/images/rightbottomright.png" alt="" class="rightbottomright">
+                <img src="/images/bottemleft.png" alt="" class="rightbottomleft">
+            </div>
+            <div class="container hero-container">
+                <h1 class="hero-title">Shopping Cart</h1>
+                <p class="hero-breadcrumb">Home / Shop / Shopping Cart</p>
+            </div>
+            <div class="weather-info">
+                <span>Thunderstorm</span>
+                <span>w... In effect</span>
+            </div>
+        </section>
+
+        
+        <section class="cart-section">
+            <div class="container">
+                
+                <div class="coupon-section">
+                    <div class="coupon-input-group">
+                        <input type="text" placeholder="Enter Coupon">
+                        <button class="apply-btn">Apply Now</button>
+                    </div>
+                    <div class="coupon-actions">
+                        <button class="clear-btn">Clear All</button>
+                        <button class="update-btn">Update Cart</button>
+                    </div>
+                </div>
+
+                
+                <div class="cart-table-container">
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>Product Name</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="product-info">
+                                    <img src="/images/mainspan1image1.png" alt="Burger Patties">
+                                    <span>Burger Patties</span>
+                                </td>
+                                <td class="price">$1.99</td>
+                                <td>
+                                    <div class="quantity-control">
+                                        <button class="qty-btn minus"><i class="fas fa-minus"></i></button>
+                                        <input type="number" value="1" min="1" class="qty-input">
+                                        <button class="qty-btn plus"><i class="fas fa-plus"></i></button>
+                                    </div>
+                                </td>
+                                <td class="subtotal">$1.99</td>
+                            </tr>
+                            <tr>
+                                <td class="product-info">
+                                    <img src="images/mainspan1image2.png" alt="Best Pizza Dough">
+                                    <span>Best Pizza Dough</span>
+                                </td>
+                                <td class="price">$1.99</td>
+                                <td>
+                                    <div class="quantity-control">
+                                        <button class="qty-btn minus"><i class="fas fa-minus"></i></button>
+                                        <input type="number" value="1" min="1" class="qty-input">
+                                        <button class="qty-btn plus"><i class="fas fa-plus"></i></button>
+                                    </div>
+                                </td>
+                                <td class="subtotal">$1.99</td>
+                            </tr>
+                            <tr>
+                                <td class="product-info">
+                                    <img src="/images/mainspan1image1.png" alt="Burger Patties">
+                                    <span>Burger Patties</span>
+                                </td>
+                                <td class="price">$1.99</td>
+                                <td>
+                                    <div class="quantity-control">
+                                        <button class="qty-btn minus"><i class="fas fa-minus"></i></button>
+                                        <input type="number" value="1" min="1" class="qty-input">
+                                        <button class="qty-btn plus"><i class="fas fa-plus"></i></button>
+                                    </div>
+                                </td>
+                                <td class="subtotal">$1.99</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                
+                <div class="cart-total-section">
+                    <div class="cart-total-card">
+                        <div class="total-row">
+                            <span>SUBTOTAL</span>
+                            <span class="total-amount">$40</span>
+                        </div>
+                        <div class="total-row grand-total">
+                            <span>Grand Total</span>
+                            <span class="grand-amount">$20</span>
+                        </div>
+                        <button class="checkout-btn">Proceed To Checkout</button>
+                    </div>
+                </div>
+
+                
+                <div class="mobile-cart-items">
+                    <div class="mobile-cart-item">
+                        <img src="/images/burger-patties.png" alt="Burger Patties">
+                        <div class="mobile-item-details">
+                            <h4>Burger Patties</h4>
+                            <div class="mobile-price-qty">
+                                <span class="mobile-price">$1.99</span>
+                                <div class="mobile-quantity">
+                                    <button class="qty-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="number" value="1" min="1" class="qty-input">
+                                    <button class="qty-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mobile-cart-item">
+                        <img src="/images/pizza-dough.png" alt="Best Pizza Dough">
+                        <div class="mobile-item-details">
+                            <h4>Best Pizza Dough</h4>
+                            <div class="mobile-price-qty">
+                                <span class="mobile-price">$1.99</span>
+                                <div class="mobile-quantity">
+                                    <button class="qty-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="number" value="1" min="1" class="qty-input">
+                                    <button class="qty-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mobile-cart-item">
+                        <img src="/images/burger-patties.png" alt="Burger Patties">
+                        <div class="mobile-item-details">
+                            <h4>Burger Patties</h4>
+                            <div class="mobile-price-qty">
+                                <span class="mobile-price">$1.99</span>
+                                <div class="mobile-quantity">
+                                    <button class="qty-btn minus"><i class="fas fa-minus"></i></button>
+                                    <input type="number" value="1" min="1" class="qty-input">
+                                    <button class="qty-btn plus"><i class="fas fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="cta-section">
+            <div class="container cta-container">
+                <div class="cta-content">
+                    <img src="/images/logo.png" alt="Khadyo" class="cta-logo">
+                    <h2 class="cta-title">Feel Hunger! Order Your <span class="highlight">Like Food.</span></h2>
+                    <a href="#" class="cta-button">Order Now</a>
+                </div>
+            </div>
+        </section>
+
+        
+        <footer id="footer">
+            <div id="footer_inner">
+                <img class="pizza" src="/images/section7image2.png" alt="">
+                <div class="footer-content">
+                    <div class="footer-col">
+                        <h4>Address</h4>
+                        <p>570 8th Ave, New York, NY 10018 United States</p>
+                        <div class="weather-small">
+                            <span>Thunderstorm</span>
+                            <span>w... In effect</span>
+                        </div>
+                        <p class="footer-link">view google map</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Book a Table</h4>
+                        <p>Dogfood och Sliders foodtruck. Under Om oss kan ni läsa</p>
+                        <p class="footer-link">Make a Call</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Opening hours</h4>
+                        <p>monday-friday: 8am - 4pm<br>saturday: 9am - 5pm</p>
+                        <p class="footer-link">Make a Call</p>
+                    </div>
+                    <div class="footer-col newsletter">
+                        <h4>Newsletter</h4>
+                        <input type="email" placeholder="Enter Your Email">
+                        <button><i class="fa-brands fa-telegram"></i> Subscribe</button>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>Copyright@2021 <span class="copyright-span">Khadyo</span></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        if (mobileMenu) {
+            mobileMenu.addEventListener('click', () => {
+                navMenu.classList.toggle('show');
+            });
+        }
+    </script>
+</body>
+</html>

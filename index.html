@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khadyo - Responsive Restaurant Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <header>
+            <div class="logo">
+                <img src="/images/logo.png" alt="Khadyo">
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="/index.html">HOME</a></li>
+                    <li><a href="/AboutUS.html" class="active">ABOUT US</a></li>
+                    <li><a href="/Menu.html">MENU</a></li>
+                    <li><a href="/Blog.html">BLOG</a></li>
+                    <li><a href="/checkout.html">PAGES</a></li>
+                    <li><a href="/ContactUS.html">CONTACT US</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <a href="/wishlistpage.html"><button><i class="fas fa-heart"></i></button></a>
+                <a href="/profile.html"><button class="active"><i class="fas fa-user"></i></button></a>
+                <a href="/shopping.html"><button><i class="fas fa-shopping-basket"></i></button></a>
+                <button class="login-btn">Login</button>
+            </div>
+        </header>
+
+    
+    <section id="home">
+        <div class="home-content">
+            <h1>ENJOY OUR<br>DELICIOUS <span>Food</span></h1>
+            <div class="home-buttons">
+                <button class="btn-primary">BUY ONE . GET ONE</button>
+                <button class="btn-secondary">FREE</button>
+            </div>
+            <div class="price-tag">PRICE : $10.50</div>
+            <div class="delivery-info">
+                <img src="/images/Delivery.png" alt="Delivery">
+                <p>Delivery Order Num.<span>123-59794069</span></p>
+                <button class="btn-delivery">Try It Now</button>
+            </div>
+        </div>
+        <div class="home-image">
+            <img src="/images/home-pizza.png" alt="Pizza">
+        </div>
+    </section>
+
+    
+    <section id="booking">
+        <div class="booking-container">
+            <div class="booking-title">
+                <h3>Online Booking</h3>
+                <h2>Table <span>Booking</span></h2>
+            </div>
+            <div class="booking-form">
+                <select>
+                    <option>4 People</option>
+                    <option>3 People</option>
+                    <option>2 People</option>
+                    <option>1 People</option>
+                </select>
+                <input type="date">
+                <select>
+                    <option>07:24 PM</option>
+                    <option>08:00 PM</option>
+                    <option>09:00 PM</option>
+                </select>
+                <button>Find Table</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about">
+        <div class="about-container">
+            <div class="about-images">
+                <img src="/images/leftimge.jpg" alt="Food">
+                <img src="/images/leftbottomeimge.jpg" alt="Food">
+                <img src="/images/rightimge.jpg" alt="Food">
+                <div style="background: #ff0000; padding: 20px; color: #fff; text-align: center; border-radius: 10px;">
+                    <h3 style="font-size: 36px;">2000 +</h3>
+                    <p>food items</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <h2>Fresh taste at a great price, only for <span>hungry people.</span></h2>
+                <p>Food is a restaurant, bar and coffee roastery located on a busy corner site in Farringdon's Exmouth Market. With glazed.</p>
+                <div class="feature-box">
+                    <img src="/images/img2.png" alt="Burger">
+                    <div>
+                        <h4>Garlic Burger Parties</h4>
+                        <p>It is a long established fact that a reader BBQ food Chicken.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="menu-categories">
+        <div class="section-title">
+            <h3>Food Items</h3>
+            <h2>Popular <span>Menu</span></h2>
+        </div>
+        <div class="categories-grid">
+            <div class="category-item" style="background: #ff0000;">
+                <img src="/images/outerimage1.png" alt="Pizza">
+                <p style="color: #fff;">Pizza</p>
+            </div>
+            <div class="category-item">
+                <img src="/images/outerimage2.png" alt="Burger">
+                <p>Burger</p>
+            </div>
+            <div class="category-item">
+                <img src="/images/outrimage3.png" alt="Chicken">
+                <p>Chicken</p>
+            </div>
+            <div class="category-item">
+                <img src="/images/outerimage4.png" alt="Drinks">
+                <p>Drinks</p>
+            </div>
+            <div class="category-item">
+                <img src="/images/outerimage5.png" alt="Drinks">
+                <p>Drinks</p>
+            </div>
+            <div class="category-item">
+                <img src="/images/outerimage6.png" alt="Combo">
+                <p>Combo Menu</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="popular-items">
+        <div class="items-grid">
+            <div class="item-card">
+                <img src="/images/section5image1.png" alt="Margherita">
+                <h3>Margherita</h3>
+                <p>Shirmp. Squid, Pineapple</p>
+                <div class="item-price">$15.00</div>
+            </div>
+            <div class="item-card">
+                <img src="/images/section5image2.png" alt="Tomato">
+                <h3>Tomato</h3>
+                <p>Shirmp. Squid, Pineapple</p>
+                <div class="item-price">$15.00</div>
+            </div>
+            <div class="item-card">
+                <img src="/images/section5image3.png" alt="Marinara">
+                <h3>Marinara</h3>
+                <p>Shirmp. Squid, Pineapple</p>
+                <div class="item-price">$15.00</div>
+            </div>
+            <div class="item-card">
+                <img src="/images/section5image4.png" alt="Frutti Di Mare">
+                <h3>Frutti Di Mare</h3>
+                <p>Shirmp. Squid, Pineapple</p>
+                <div class="item-price">$15.00</div>
+            </div>
+            <div class="item-card">
+                <img src="/images/section5image5.png" alt="Americana">
+                <h3>Americana</h3>
+                <p>Shirmp. Squid, Pineapple</p>
+                <div class="item-price">$15.00</div>
+            </div>
+            <div class="item-card">
+                <img src="/images/section5image6.png" alt="Pizza Al Pesto">
+                <h3>Pizza Al Pesto</h3>
+                <p>Shirmp. Squid, Pineapple</p>
+                <div class="item-price">$15.00</div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 50px;">
+            <button class="btn-secondary" style="padding: 15px 50px;">Order Now</button>
+        </div>
+    </section>
+
+    
+    <section id="special-offers">
+        <div class="offers-grid">
+
+            <div class="offer-card large">
+                <img class="section7image1" src="images/section7image1.png" alt="section7image1">
+                <h3>Buzzed Burger</h3>
+                <p>Sale off 50% only this week</p>
+                <button>Order Now</button>
+            </div>
+
+            <div class="offer-card" style="background: #4CAF50; color: #fff;">
+                <img class="section7image2" src="images/section7image2.png" alt="section7image2">
+                <h3 class="h3">Super Delicious Pizza</h3>
+                <p class="p">ORDER NOW</p>
+                <div style="position: absolute; top: 20px; right: 78px; background: #ff0000; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <span>$15</span>
+                </div>
+            </div>
+            <div class="offer-card hello"  style="background: rgb(168, 73, 73); color: #fff; grid-row: span 2; padding: 0px;">
+                <div class="section7imgcard">
+                    <img class="section7image3" src="images/blog7.png" alt="blog7">
+                    <h3>Super Combo Burger</h3>
+                    <button style="position: absolute; top: 150px; z-index: 1000;">ORDER NOW</button>
+                </div>
+            </div>
+            <div class="offer-card" style="background: #FF9800;">
+              <img class="section7image4" src="images/section7image4.png" alt="section7image4">
+                <h3>Super Combo Burger</h3>
+                <p>ORDER NOW</p>
+            </div>
+            <div class="offer-card" style="background: #4CAF50; color: #fff;">
+                <img class="section7image2" src="images/section7image2.png" alt="section7image2">
+                <h3 class="h3">Super Delicious Pizza</h3>
+               
+                <p class="p1">ORDER NOW</p>
+                <div style="position: absolute; top: 20px; right: 78px; background: #ff0000; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <span>$15</span>
+                </div>
+            </div>
+            <div class="offer-card" style="background: #FF9800;">
+                  <img class="section7image4" src="images/section7image4.png" alt="section7image4">
+                <h3>Super Combo Burger</h3>
+                <p>ORDER NOW</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="coming-soon">
+        <div class="coming-soon-container">
+            <div class="soon-content">
+                <h2>SPICY CHICKEN <span>PIZZA</span></h2>
+                <p>FOOD</p>
+                <p style="color: #fff; font-size: 16px;">Comming Soon</p>
+                <p style="color: #fff; font-size: 18px;">Feel Hunger! Order Your Favourite Food.</p>
+                <div class="timer">
+                    <div class="timer-block">
+                        <div class="number">00</div>
+                        <div class="label">Days</div>
+                    </div>
+                    <div class="timer-block">
+                        <div class="number">00</div>
+                        <div class="label">Hour</div>
+                    </div>
+                    <div class="timer-block">
+                        <div class="number">00</div>
+                        <div class="label">Minutes</div>
+                    </div>
+                    <div class="timer-block">
+                        <div class="number">00</div>
+                        <div class="label">Seconds</div>
+                    </div>
+                </div>
+                <button class="btn-secondary">Order Now</button>
+            </div>
+            <div class="soon-image">
+                <img src="/images/section8pizza.png" alt="Pizza">
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="testimonials">
+        <div class="section-title">
+            <h3>testimonial</h3>
+            <h2>Client <span>Feedback</span></h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                     <img src="images/section9image7.png" alt="Client">
+                    <div>
+                        <h4>Christ Deo</h4>
+                        <p>CEO A4Teach Ltd.</p>
+                    </div>
+                </div>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores voluptas sunt cupiditate doloribus non et assumenda illo porro nisi pariatur.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="/images/section9image6.png" alt="Client">
+                    <div>
+                        <h4>Lipayka Maya</h4>
+                        <p>CEO SoftTechit Ltd.</p>
+                    </div>
+                </div>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores voluptas sunt cupiditate doloribus non et assumenda illo porro nisi pariatur.</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="delivery">
+        <div class="delivery-container">
+            <div class="delivery-image">
+                <img src="/images/section10image1.png" alt="Delivery">
+            </div>
+            <div class="delivery-content">
+                <h3>Delivery</h3>
+                <h2>A Moments of Delivered On Right Time & Place</h2>
+                <p>Food Khan is a restaurant, bar and coffee roastery located on a busy corner site in Farringdon's Exmouth Market. With glazed frontage on two sides of the building, overlooking the market and a bustling London inteon.</p>
+                <div class="delivery-contact">
+                    <span>delivery order num.</span>
+                    <span style="color: #ff0000;">123-59794069</span>
+                    <button class="btn-secondary">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="blog">
+        <div class="section-title">
+            <h3>Food Khan</h3>
+            <h2>Blog & <span>News</span></h2>
+        </div>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="/images/section11image1.jpg" alt="Blog">
+                <div class="blog-content">
+                    <div class="blog-date">02 Dec</div>
+                    <div class="blog-meta">
+                        <span><i class="fa-solid fa-tag"></i> Chicken Burger</span>
+                        <span><i class="fa-solid fa-user"></i> Millone Hirdoy</span>
+                    </div>
+                    <h3>Game Day Burger With Handmade</h3>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="/images/section11image2.jpg" alt="Blog">
+                <div class="blog-content">
+                    <div class="blog-date">02 Dec</div>
+                    <div class="blog-meta">
+                        <span><i class="fa-solid fa-tag"></i> Pizza</span>
+                        <span><i class="fa-solid fa-user"></i> Millone Hirdoy</span>
+                    </div>
+                    <h3>Delicous Pizza With On A Wooden</h3>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="/images/section11image3.jpg" alt="Blog">
+                <div class="blog-content">
+                    <div class="blog-date">02 Dec</div>
+                    <div class="blog-meta">
+                        <span><i class="fa-solid fa-tag"></i> Chicken Burger</span>
+                        <span><i class="fa-solid fa-user"></i> Millone Hirdoy</span>
+                    </div>
+                    <h3>Game Day Burger With Handmade</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer id="footer">
+        <div id="footer_inner">
+            <img class="pizza" src="/images/section7image2.png" alt="">
+            <div class="footer-content">
+            <div class="footer-col">
+                <h4>Address</h4>
+                <p>570 8th Ave, New York, NY 10018 United States</p>
+                <p>view google map</p>
+            </div>
+            <div class="footer-col">
+                <h4>Book a Table</h4>
+                <p>Dogfood och Sliders foodtruck. Under Om oss kan ni läsa</p>
+                <p>Make a Call</p>
+            </div>
+            <div class="footer-col">
+                <h4>Opening hours</h4>
+                <p>monday-friday: 8am - 4pm<br>saturday: 9am - 5pm</p>
+                <p>Make a Call</p>
+            </div>
+            <div class="footer-col newsletter">
+                <h4>Newsletter</h4>
+                <input type="email" placeholder="Enter Your Email">
+                <button><i class="fa-brands fa-telegram"></i> Subscribe</button>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright@2021 <span style="color: #ff0000;">Khadyo</span></p>
+        </div>
+        </div>
+    </footer>
+
+
+     <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        if (mobileMenu) {
+            mobileMenu.addEventListener('click', () => {
+                navMenu.classList.toggle('show');
+            });
+        }
+    </script>
+</body>
+</html>

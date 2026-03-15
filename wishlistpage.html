@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khadyo - Wishlist</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="wishlistpage.css">
+</head>
+<body>
+    <div id="main">
+        
+        <header>
+            <div class="logo">
+                <a href="/index.html"><img src="/images/logo.png" alt="Khadyo"></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="/index.html">HOME</a></li>
+                    <li><a href="/AboutUS.html">ABOUT US</a></li>
+                    <li><a href="/Menu.html">MENU</a></li>
+                    <li><a href="/Blog.html">BLOG</a></li>
+                    <li><a href="/pages.html">PAGES</a></li>
+                    <li><a href="/ContactUS.html">CONTACT US</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <a href="/wishlistpage.html"><button class="active"><i class="fas fa-heart"></i></button></a>
+                <a href="/profile.html"><button><i class="fas fa-user"></i></button></a>
+                <a href="/shopping.html"><button><i class="fas fa-shopping-basket"></i></button></a>
+                <button class="login-btn">Login</button>
+            </div>
+        </header>
+
+        
+        <section class="wishlist-hero">
+            <div class="hero-bg-pattern"></div>
+            <div class="hero-decor-left">
+                <img src="/images/cornerleft.png" alt="">
+                <img src="/images/cornertop.png" alt="" class="cornertop">
+            </div>
+            <div class="hero-decor-right">
+                <img src="/images/section7image5.png" alt="" class="section1image5">
+                <img src="/images/cornertop.png" alt="" class="cornertop1">
+                <img src="/images/rightbottomright.png" alt="" class="rightbottomright">
+                <img src="/images/bottemleft.png" alt="" class="rightbottomleft">
+            </div>
+            <div class="container hero-container">
+                <h1 class="hero-title">Wishlist Page</h1>
+                <p class="hero-breadcrumb">Home / Wishlist Page</p>
+            </div>
+            <div class="weather-info">
+                <span>28°C</span>
+                <span>Sunny</span>
+            </div>
+        </section>
+
+        
+        <section class="wishlist-section">
+            <div class="container">
+                <h2 class="section-title">My Wishlist</h2>
+                
+                <div class="wishlist-table-container">
+                    <table class="wishlist-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Stock status</th>
+                                <th>Action</th>
+                                <th>Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="product-info">
+                                    <img src="/images/wishlistimage1.png" alt="Drinks">
+                                    <span>Drinks</span>
+                                </td>
+                                <td class="price">$29.99</td>
+                                <td class="stock in-stock">Stock</td>
+                                <td><button class="add-to-cart">Add To Cart</button></td>
+                                <td><button class="remove-item"><i class="fas fa-trash"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td class="product-info">
+                                    <img src="/images/wishlistimage2.png" alt="Chicken">
+                                    <span>Chicken</span>
+                                </td>
+                                <td class="price">$29.99</td>
+                                <td class="stock in-stock">Stock</td>
+                                <td><button class="add-to-cart">Add To Cart</button></td>
+                                <td><button class="remove-item"><i class="fas fa-trash"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td class="product-info">
+                                    <img src="/images/wishlistimage3.png" alt="Chicken Covy">
+                                    <span>Chicken Covy</span>
+                                </td>
+                                <td class="price">$29.99</td>
+                                <td class="stock out-of-stock">Out of Stock</td>
+                                <td><button class="add-to-cart" disabled>Add To Cart</button></td>
+                                <td><button class="remove-item"><i class="fas fa-trash"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                
+                <div class="pagination">
+                    <a href="#" class="prev"><i class="fas fa-chevron-left"></i> Prev</a>
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <span>...</span>
+                    <a href="#">10</a>
+                    <a href="#" class="next">Next <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="cta-section">
+            <div class="container cta-container">
+                <div class="cta-content">
+                    <img src="/images/logo.png" alt="Khadyo" class="cta-logo">
+                    <h2 class="cta-title">Feel Hunger! Order Your <span class="highlight">Like Food.</span></h2>
+                    <a href="#" class="cta-button">Order Now</a>
+                </div>
+            </div>
+        </section>
+
+        
+        <footer id="footer">
+            <div id="footer_inner">
+                <img class="pizza" src="/images/section7image2.png" alt="">
+                <div class="footer-content">
+                    <div class="footer-col">
+                        <h4>Address</h4>
+                        <p>570 8th Ave, New York, NY 10018 United States</p>
+                        <div class="weather-small">
+                            <span>28°C</span>
+                            <span>Sunny</span>
+                        </div>
+                        <p class="footer-link">view google map</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Book a Table</h4>
+                        <p>Dogfood och Sliders foodtruck. Under Om oss kan ni läsa</p>
+                        <p class="footer-link">Make a Call</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Opening hours</h4>
+                        <p>monday-friday: 8am - 4pm<br>saturday: 9am - 5pm</p>
+                        <p class="footer-link">Make a Call</p>
+                    </div>
+                    <div class="footer-col newsletter">
+                        <h4>Newsletter</h4>
+                        <input type="email" placeholder="Enter Your Email">
+                        <button><i class="fa-brands fa-telegram"></i> Subscribe</button>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>Copyright@2021 <span class="copyright-span">Khadyo</span></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        if (mobileMenu) {
+            mobileMenu.addEventListener('click', () => {
+                navMenu.classList.toggle('show');
+            });
+        }
+    </script>
+</body>
+</html>
